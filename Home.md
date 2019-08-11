@@ -1,7 +1,7 @@
 Tasks
 
 - serve command
-- org chart 
+- org chart examples
 - vue foundation
 - npm setup (cli , app)
 - Layout (menu)
