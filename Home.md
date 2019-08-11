@@ -3,7 +3,7 @@ Tasks
 - serve command
 - org chart 
 - vue foundation
-- npm setup
+- npm setup (cli , app)
 - Layout (menu)
 - Text Load
 - Concat
