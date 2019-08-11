@@ -1,12 +1,13 @@
 Tasks
 
 - :smile:  serve command
-- org chart examples
-- :running_man:  vue foundation
+- :running_man:  org chart examples
+- :smile:   vue foundation
 - :smile: npm setup (cli , app)
-- Layout (menu)
+- :running_man:Layout (menu)
+- sitemap chart
 - Text Load
 - Concat
 - Design
 - fix
-- serve command fixed
+- serve command fixed 
