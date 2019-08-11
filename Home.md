@@ -2,7 +2,7 @@ Tasks
 
 - :smile:  serve command
 - org chart examples
-- vue foundation
+- :running_man:  vue foundation
 - :smile: npm setup (cli , app)
 - Layout (menu)
 - Text Load
