@@ -1,9 +1,9 @@
 Tasks
 
-- serve command
+- :smile:  serve command
 - org chart examples
 - vue foundation
-- npm setup (cli , app)
+- :smile: npm setup (cli , app)
 - Layout (menu)
 - Text Load
 - Concat
